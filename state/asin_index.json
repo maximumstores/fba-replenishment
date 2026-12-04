@@ -1,5 +1,5 @@
 {
- "rows": 49175,
+ "rows": 49136,
  "asins": 5548,
  "missing": [],
  "by_tab": {
@@ -18,6 +18,6 @@
   "Orders": 17217,
   "Orders UK": 36,
   "Warehouse UK": 36,
-  "stock Amazon": 24103
+  "stock Amazon": 24064
  }
 }
