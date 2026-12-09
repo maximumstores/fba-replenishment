@@ -1,11 +1,11 @@
 {
- "rows": 48478,
+ "rows": 48384,
  "asins": 5534,
  "missing": [],
  "by_tab": {
   "AWD-inventory-reports": 1695,
   "All stock at warehouses": 57,
-  "Amazon UK": 1598,
+  "Amazon UK": 1574,
   "FF BOX DE Bremen Eglobetrade": 85,
   "FF BOX DE Bremen Maximumstores": 106,
   "FF BOX Kodersdorf": 205,
@@ -18,6 +18,6 @@
   "Orders": 17247,
   "Orders UK": 36,
   "Warehouse UK": 36,
-  "stock Amazon": 23441
+  "stock Amazon": 23371
  }
 }
