@@ -1,23 +1,26 @@
 {
- "rows": 49037,
- "asins": 5929,
- "missing": [],
+ "rows": 8954,
+ "asins": 2544,
+ "missing": [
+  "stock Amazon: ошибка ",
+  "AWD-inventory-reports: ошибка ",
+  "Orders: ошибка ",
+  "Fulfillment-BOX TX: ошибка ",
+  "Fulfillment-BOX FL: ошибка ",
+  "Fulfillment-BOX CA: ошибка ",
+  "Fulfillment-BOX DE: ошибка "
+ ],
  "by_tab": {
-  "AWD-inventory-reports": 1695,
   "All stock at warehouses": 57,
-  "Amazon UK": 1579,
+  "Amazon UK": 1580,
   "FF BOX DE Bremen Eglobetrade": 85,
   "FF BOX DE Bremen Maximumstores": 106,
   "FF BOX Kodersdorf": 205,
   "FFBOX-CA EFusion": 11,
-  "Fulfillment-BOX CA": 1478,
-  "Fulfillment-BOX DE": 687,
-  "Fulfillment-BOX FL": 604,
-  "Fulfillment-BOX TX": 735,
-  "Order DE": 502,
-  "Orders": 17103,
+  "Order DE": 514,
+  "Orders": 13,
   "Orders UK": 36,
   "Warehouse UK": 36,
-  "stock Amazon": 24118
+  "stock Amazon": 6311
  }
 }
