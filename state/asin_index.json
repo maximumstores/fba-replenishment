@@ -1,6 +1,6 @@
 {
- "rows": 8926,
- "asins": 2545,
+ "rows": 8826,
+ "asins": 2541,
  "missing": [
   "stock Amazon: ошибка ",
   "AWD-inventory-reports: ошибка ",
@@ -12,15 +12,15 @@
  ],
  "by_tab": {
   "All stock at warehouses": 57,
-  "Amazon UK": 1571,
+  "Amazon UK": 1569,
   "FF BOX DE Bremen Eglobetrade": 85,
   "FF BOX DE Bremen Maximumstores": 106,
   "FF BOX Kodersdorf": 205,
   "FFBOX-CA EFusion": 11,
-  "Order DE": 514,
+  "Order DE": 473,
   "Orders": 13,
   "Orders UK": 36,
   "Warehouse UK": 36,
-  "stock Amazon": 6292
+  "stock Amazon": 6235
  }
 }
