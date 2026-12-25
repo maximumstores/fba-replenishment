@@ -1,6 +1,6 @@
 {
- "rows": 8801,
- "asins": 2522,
+ "rows": 8890,
+ "asins": 2521,
  "missing": [
   "stock Amazon: ошибка ",
   "AWD-inventory-reports: ошибка ",
@@ -21,6 +21,6 @@
   "Orders": 13,
   "Orders UK": 36,
   "Warehouse UK": 36,
-  "stock Amazon": 6102
+  "stock Amazon": 6191
  }
 }
